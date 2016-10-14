@@ -40,6 +40,6 @@ Besoin de support ? Ouvrez une issue ici : [Issue Codiad](https://github.com/Cod
     </tr>
 </table>
 
-Vous trouverez plus d'information sur les API **ICI**
+Vous trouverez plus d'information sur les API => [ICI](https://github.com/chrisfra/Codiad/wiki/API)
 
 La troisième partie sur les forks peut être trouvée **ICI**
